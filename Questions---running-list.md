@@ -1,5 +1,7 @@
 This is for a running list of questions that came up during our reading or discussion of the book chapters.  
 
+**Chapter 3**
+
 **Chapter 2**
 
 
