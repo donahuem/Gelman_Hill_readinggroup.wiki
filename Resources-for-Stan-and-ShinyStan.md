@@ -8,3 +8,5 @@ ShinyStan can also be used with the output from any MCMC.
 Documentation for rstan is here:  https://cran.r-project.org/web/packages/rstan/rstan.pdf
 
 Documentation for shinystan is here:  https://github.com/stan-dev/shinystan/wiki
+
+Gelman post on shinystan:  http://andrewgelman.com/2015/03/02/introducing-shinystan/
