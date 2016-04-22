@@ -1,4 +1,5 @@
-To use Stan in R, install package rstan.  It will install all the dependencies.
+See here for complete installation instructions for rstan:
+https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started#prerequisites
 
 To use Shiny to display MCMC output, install shinystan.  It will install all the dependencies.  
 
